@@ -16,6 +16,7 @@ price the other six accounts use.
 Usage: python3 stocks-paper/ibs_account.py [--json]
 """
 import csv
+import math
 import json
 import pathlib
 import sys
@@ -59,7 +60,7 @@ def run_symbol(sym):
                 shares, entry = 0.0, None
                 continue  # no re-entry on the exit day
         if not shares and ibs is not None and ibs < IBS_ENTRY:
-            shares = round(cash / r["adj_close"], 4)
+            shares = math.floor(cash / r["adj_close"] * 10000) / 10000  # never spend more than the sleeve
             cost = round(shares * r["adj_close"], 2)
             entry = (i, r["adj_close"], cost)
             cash = round(cash - cost, 2)
