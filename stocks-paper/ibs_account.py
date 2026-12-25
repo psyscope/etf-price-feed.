@@ -23,7 +23,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 START = "2026-11-20"
-END = "2026-12-18"
+END = "2027-04-30"
 SYMBOLS = ("SPY", "QQQ")
 SLEEVE = 5000.0
 IBS_ENTRY = 0.2
