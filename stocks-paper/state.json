@@ -2,7 +2,7 @@
   "opened": "2026-11-20",
   "last_run_date": "2026-11-20",
   "price_source": "psyscope/etf-price-feed. data/<TICKER>.csv adj_close",
-  "end_date": "2026-12-18",
+  "end_date": "2027-04-30",
   "accounts": {
     "1": {
       "name": "SPY 10-month SMA filter",
